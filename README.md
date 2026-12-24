@@ -1,3 +1,5 @@
+> **Mohit Decodes Resources:** [NestJS 2027 Complete Backend & E-Commerce API Handbook (₹59 / $1)](https://mohitdecodes.in/ebooks/nestjs-2027-complete-handbook-by-mohitdecodes) • [All 2027 E-Books](https://mohitdecodes.in/ebooks) • [Live ₹199/mo Cohort](https://mohitdecodes.in/premium-course) • [mohitdecodes.in](https://mohitdecodes.in)
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
